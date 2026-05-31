@@ -1,0 +1,7 @@
+videos=5
+mean_psnr_bicubic=33.8328
+mean_psnr_sr=36.9694
+mean_ssim_bicubic=0.9527
+mean_ssim_sr=0.9788
+mean_psnr_gain=3.1367
+mean_ssim_gain=0.0261

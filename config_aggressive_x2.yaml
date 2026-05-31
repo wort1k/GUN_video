@@ -1,0 +1,26 @@
+data:
+  root: "data/youtube8m_frames"
+  crop_size_hr: 96
+  seq_len: 3
+  max_frames: 0
+
+model:
+  upscale: 2
+  num_res_blocks: 12
+
+train:
+  epochs: 50
+  batch_size: 4
+  num_workers: 2
+  lr_g: 0.00012
+  lr_d: 0.00003
+  d_update_every: 2
+  label_smooth_real: 0.9
+  label_fake: 0.0
+  lambda_pixel: 0.6
+  lambda_perceptual: 0.2
+  lambda_temporal: 0.03
+  lambda_adv: 0.003
+  log_every: 50
+  save_every: 1
+  out_dir: "checkpoints_aggressive_x2"
